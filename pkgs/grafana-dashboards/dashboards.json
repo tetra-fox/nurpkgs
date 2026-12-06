@@ -16,8 +16,8 @@
   },
   "nvidia-gpu": {
     "id": 14574,
-    "revision": 20,
-    "hash": "sha256-oLA8kk2WLpBETptXAJHk327xAmHAnnHPoPe3rCnjCKM="
+    "revision": 21,
+    "hash": "sha256-tkb8WjvzaDGDBs/Hs8VXztciuhqutxFr4QpvLlha/+U="
   },
   "zfs-pool-performance-and-health": {
     "id": 24987,
