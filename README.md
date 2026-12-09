@@ -6,6 +6,7 @@
 - `kdl-lsp` - [kdl-lsp](https://github.com/kdl-org/kdl-rs), the LSP server for [KDL](https://kdl.dev)
 - `obs-kwin-capture` - [kwin-screen-capture](https://codeberg.org/marvin1099/kwin-screen-capture), an OBS source that captures KWin outputs without the screencast portal
 - `vrcx-nightly` — [VRCX](https://github.com/vrcx-team/VRCX) built from the latest master commit
+- `segoe-ui` — Microsoft's Segoe UI, fetched from Microsoft at build time. Unfree and never cached, since the EULA forbids redistribution and limits use to developing software for Microsoft platforms
 - `apple-color-emoji` — Apple Color Emoji repacked for Linux (via [samuelngs/apple-emoji-ttf](https://github.com/samuelngs/apple-emoji-ttf))
 - `pony-hyprcursors` — vectorized hyprcursor builds of [Sullindir's MLP pony cursor packs](https://www.deviantart.com/sullindir/gallery); the original `.ani` files are bundled and converted to svg pixel grids at build time. Each pony installs to `share/icons/<Name>` (Rainbow-Dash, Rainbow-Dash-Alternate, Applejack, Fluttershy, Pinkie-Pie, Rarity, Twilight-Sparkle, Princess-Luna, Octavia, Derpy-Hooves, Vinyl-Scratch, Discord, Queen-Chrysalis); pick one with `hyprctl setcursor <Name> <size>`
 - `grafana-dashboards.*` — community dashboards from [grafana.com](https://grafana.com/grafana/dashboards/), uid-rewritten for stable provisioning, `.override`-able datasource. Bundling helpers live in `pkgs.grafana-dashboards.lib.*`. See [`pkgs/grafana-dashboards/README.md`](./pkgs/grafana-dashboards/README.md).
@@ -71,7 +72,7 @@ nix build github:tetra-fox/nurpkgs#surge-dm
 ```
 
 > [!IMPORTANT]
-> `apple-color-emoji` and `pony-hyprcursors` are `unfreeRedistributable` (the latter is built on Hasbro IP). You'll need `allowUnfree` (or a predicate) on your nixpkgs config.
+> `apple-color-emoji` and `pony-hyprcursors` are `unfreeRedistributable` (the latter is built on Hasbro IP). You'll need `allowUnfree` (or a predicate) on your nixpkgs config. `segoe-ui` is plain `unfree` and isn't in the binary cache, so it always builds locally.
 
 ## Binary cache
 
